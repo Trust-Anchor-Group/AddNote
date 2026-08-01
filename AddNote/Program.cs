@@ -175,7 +175,7 @@ internal class Program
 			object Result = await ExternalNotes.AddNote(DomainName, CertificateFileName, CertificatePassword, TokenId, Note);
 
 			Console.Out.WriteLine("Note added...");
-			Console.Out.WriteLine("Response: " + Expression.ToString(Result));
+			Console.Out.WriteLine("Response: " + Expression.ToExpressionString(Result));
 
 			return 0;
 		}
